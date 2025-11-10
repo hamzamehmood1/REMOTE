@@ -1,0 +1,36 @@
+# Data files
+data/*.SAFE/
+data/*.zip
+*.SAFE/
+*.zip
+
+# Output files
+*.png
+*.tif
+*.tiff
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
